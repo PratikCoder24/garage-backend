@@ -54,6 +54,19 @@ public class GlobalExceptionHandler {
         );
     }
 
+    @ExceptionHandler
+    public ResponseEntity<ErrorResponseDTO> handleFuelImageAnalysisException(FuelImageAnalysisException ex){
+        return new ResponseEntity<>(
+                new ErrorResponseDTO(
+                        LocalDateTime.now().toString(),
+                        HttpStatus.BAD_GATEWAY.value(),
+                        "Bad Gateway",
+                        ex.getMessage()
+                ),
+                HttpStatus.BAD_GATEWAY
+        );
+    }
+
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<Map<String,String>> handleValidationException(MethodArgumentNotValidException ex){
         Map<String,String> errors = new HashMap<>();
