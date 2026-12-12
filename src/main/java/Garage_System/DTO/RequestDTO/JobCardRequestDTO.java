@@ -19,7 +19,7 @@ public class JobCardRequestDTO {
     @Positive(message = "Vehicle id must be positive")
     private Long vehicleId;
 
-    @NotBlank(message = "condition of vehicle is required")
+
     private String condition;
 
     private LocalDate deliveryDate;
