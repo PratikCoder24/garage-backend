@@ -49,6 +49,7 @@ public class JobCardServiceImpl implements JobCardService {
         JobCard jobCard = new JobCard();
         jobCard.setVehicle(vehicle);
         jobCard.setConditionNotes(request.getCondition());
+        jobCard.setDamageMarks(request.getDamageMarks());
         jobCard.setDeliveryDate(request.getDeliveryDate());
         jobCard.setStatus(Status.RECEIVED);
         jobCard.setCreatedAt(LocalDate.now());
@@ -70,6 +71,7 @@ public class JobCardServiceImpl implements JobCardService {
 
         jobCard.setVehicle(vehicle);
         jobCard.setConditionNotes(request.getCondition());
+        jobCard.setDamageMarks(request.getDamageMarks());
         jobCard.setDeliveryDate(request.getDeliveryDate());
         JobCard updatedJobCard = jobCardRepository.save(jobCard);
         return JobCardMapper.mapToDTO(updatedJobCard);

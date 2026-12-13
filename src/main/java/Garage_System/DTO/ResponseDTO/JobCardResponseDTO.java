@@ -20,6 +20,8 @@ public class JobCardResponseDTO {
 
     private String conditionNotes;
 
+    private String damageMarks;
+
     @JsonFormat(pattern = "dd-MM-yyyy")
     private LocalDate deliveryDate;
 

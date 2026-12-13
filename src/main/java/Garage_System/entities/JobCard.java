@@ -27,6 +27,9 @@ public class JobCard {
     @Column(name = "condition_notes",nullable = false,length = 1000)
     private String conditionNotes;
 
+    @Column(name = "damage_marks", columnDefinition = "json")
+    private String damageMarks;
+
     private LocalDate createdAt;
 
     private LocalDate deliveryDate;

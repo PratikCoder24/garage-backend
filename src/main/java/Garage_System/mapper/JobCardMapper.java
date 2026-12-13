@@ -14,6 +14,7 @@ public class JobCardMapper {
                 jobCard.getId(),
                 jobCard.getCreatedAt(),
                 jobCard.getConditionNotes(),
+                jobCard.getDamageMarks(),
                 jobCard.getDeliveryDate(),
                 jobCard.getStatus().toString(),
                 jobCard.getVehicle().getVehicleNumber(),

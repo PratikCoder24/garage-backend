@@ -22,5 +22,7 @@ public class JobCardRequestDTO {
 
     private String condition;
 
+    private String damageMarks;
+
     private LocalDate deliveryDate;
 }
