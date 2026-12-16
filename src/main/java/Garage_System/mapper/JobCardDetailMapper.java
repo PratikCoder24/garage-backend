@@ -45,6 +45,7 @@ public class JobCardDetailMapper {
                 jobCard.getId(),
                 jobCard.getCreatedAt(),
                 jobCard.getConditionNotes(),
+                jobCard.getDamageMarks(),
                 jobCard.getDeliveryDate(),
                 jobCard.getStatus() != null
                         ? jobCard.getStatus().toString()
